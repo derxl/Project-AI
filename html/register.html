@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signify Register</title>
+    <link rel="stylesheet" href="../static/css/register.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><span>SIGNIFY</span></div>
+            <ul class="nav-links">
+                <li><a href="home">About</a></li>
+                <li><a href="alfabet">Alfabet</a></li>
+                <li><a href="training">Training</a></li>
+            </ul>
+            <a href="register" class="button">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content">
+            <div class="left-panel">
+                <h1></h1>
+                <p></p>
+                <img src="..\static\images\31faea0b-7627-4bf3-8fe2-8d092fac7990.jpg" alt="Sign Language Illustration">
+            </div>
+            <div class="right-panel">
+                <h2>REGISTER</h2>
+                <form class="register-form">
+                    <input type="text" placeholder="Nama" name="name" required>
+                    <input type="email" placeholder="Email" name="email" required>
+                    <input type="password" placeholder="Password" name="password" required>
+                    <div class="dob-gender">
+                        <input type="date" name="dob" placeholder="Date of Birth" required>
+                        <select name="gender" required>
+                            <option value="M">M</option>
+                            <option value="F">F</option>
+                        </select>
+                    </div>
+                    <button type="submit">Register</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

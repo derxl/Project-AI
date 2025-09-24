@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signify</title>
+  <link rel="stylesheet" href="../static/css/training.css">
+  <script src="../static/js/script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">SIGNIFY</div>
+      <nav>
+        <ul>
+          <li><a href="home">About</a></li>
+          <li><a href="alfabet">Alfabet</a></li>
+          <li><a href="training">Training</a></li>
+        </ul>
+      </nav>
+      <a href="register" class="button">Login</a>
+    </div>
+  </header>
+  <main>
+    
+    <div class="output-container">
+      <video id="webcam" width="600" height="auto" autoplay></video>
+      <canvas id="canvas" style="display:none;"></canvas>
+      <div class="output-text">
+        <h1>OUTPUT</h1>
+        <p id="prediction"></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
